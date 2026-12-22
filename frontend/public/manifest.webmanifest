@@ -1,0 +1,15 @@
+{
+  "name": "FleetMind Delivery Planner",
+  "short_name": "FleetMind",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080c15",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
